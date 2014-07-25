@@ -1,4 +1,4 @@
-1. Always make your contributions for the latest `dev` branch, not `master`. So before doing anything else, switch to the `dev` branch.
+1. Always make your contributions for the latest `master` branch. So before doing anything else, make sure you get a fresh copy from the repository or make sure you `git pull origin master` to get the latest changes.
 2. And starting from there, create a new branch for each patch or feature you want to contribute.
 3. Once done with a patch / feature, do not add more commits to a feature branch (pull requests are not repository state snapshots; any change you do in that branch will be included in the pull request).
 4. If you add a new feature, please also add an example and/or tests (both for showing how it's used and for testing it still works after eventual refactorings).
